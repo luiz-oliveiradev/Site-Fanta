@@ -1,0 +1,213 @@
+@font-face {
+    font-family: Product Sans;
+    src: url(Fonts/ProductSansBold.ttf);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Product Sans;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+/*    overflow-x: hidden; */
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+#main {
+    width: 100%;
+    height: 100%;
+    background: orangered;
+
+}
+
+.nav-container {
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 10vh;
+    z-index: 99;
+}
+
+.nav-container a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 65px;
+}
+
+.nav-container img {
+    width:25px;
+    height: 25px;
+    object-fit: cover;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(150deg, rgb(255, 166, 0), rgb(255, 0, 0));
+}
+
+.hero h1 {
+    font-size: 25vw;
+    color: white;
+}
+
+#fanta {
+    position: absolute;
+    width: 40%;
+    z-index: 2;
+}
+
+#laranja-cortada {
+    position: absolute;
+    width: 15%;
+    top: 10%;
+    left: 32%;
+    z-index: 2;
+}
+
+#laranja {
+    position: absolute;
+    width: 20%;
+    top: 62%;
+    right: 28%;
+    z-index: 3;   
+}
+
+#folha {
+    position: absolute;
+    top: 10%;
+    left: 0%;
+    width: 20%;
+    transform: rotate(60deg);
+}
+
+#folha2 {
+    position: absolute;
+    top: 70%;
+    left: 80%;
+    width: 12%;
+    transform: rotate(-90deg);
+}
+
+#folha3 {
+    position: absolute;
+    width: 20%;
+    top: 10%;
+    right: 0%;
+}
+
+/* EDITANDO A SEGUNDA SEÇÃO */
+
+.two {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    background: #4d231c;
+}
+
+.left-side, .right-side {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5vh;
+    width: 50%;
+    height: 100%;
+}
+
+.left-side svg{
+    margin-top: 50vh;
+    width: 90%;
+    transform: rotateX(50deg);
+}
+
+.right-side h2{
+    color: white;
+    font-size: 5vw;
+}
+
+.right-side p{
+    color: white;
+    font-size: 1vw;
+    width: 80%;
+}
+
+/*EDITANDO TERCEIRA SEÇÃO*/
+
+.three {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    gap: 5vh;
+    background: linear-gradient(150deg, rgb(255, 166, 0), rgb(255, 0, 0));
+}
+
+.card {
+    position: relative;
+    display: flex;
+    background: white;
+    align-items: center;
+    width: 25vw;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2vh;
+    height: 70vh;
+    margin-top: 10vh;
+    border-radius: 20px;
+}
+
+.card h3 {
+    margin-top: 40vh;
+    font-size: 3vw;
+    color: black;
+}
+.card button {
+    font-size: 1vw;
+    border-radius: 50px;
+    border: none;
+    background-color:rgb(201, 141, 29);
+    color: #fff;
+    padding: 1vw 2vw;
+}
+
+#cocacola {
+    position: absolute;
+    top: -15%;
+    width: 90%;
+    left: 50%;
+    transform: translate(-50%, 0%);
+}
+
+#pepsi {
+    position: absolute;
+    top: -15%;
+    width: 90%;
+    left: 50%;
+    transform: translate(-50%, 0%);
+}
+
+.lemon {
+    position: absolute;
+    top: -30%;
+    width: 25vw;
+    left: 50%;
+    transform: translate(-50%, 0%);
+}
