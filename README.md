@@ -1,1 +1,1 @@
-Introdução sobre os comandos do git.
+Introdução sobre os comandos do gitHub Legal.
